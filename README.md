@@ -8,7 +8,8 @@
 <p > Use PNPM package manager</p>
 <code>$ pnpm install</code>
   <br>
-  <br>
 <code>$ pnpm dev</code>
+  <br>
+  <br>
 <p >Readmore about this Project  <a href="#here"> Here</a>.</p>
 
