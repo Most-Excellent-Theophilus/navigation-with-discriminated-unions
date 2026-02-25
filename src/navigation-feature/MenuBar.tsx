@@ -1,5 +1,3 @@
-"use client";
-
 
 import {
     Menubar,
@@ -62,7 +60,6 @@ function TopLevelItem({ item }: { item: NavItem }) {
                 ) : (
                     <button onClick={item.onClick}>{LabelContent}</button>
                 )}
-            {/* <Separator orientation="vertical" /> */}
             </MenubarLabel>
         </MenubarMenu>
     );
